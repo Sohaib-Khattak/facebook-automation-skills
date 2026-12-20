@@ -5,16 +5,16 @@
 # Facebook Marketing Skills for Claude Code and Codex
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/Sohaib-Khattak/facebook-skills?color=111827&label=release" alt="Latest release">
+  <img src="https://img.shields.io/github/v/release/Sohaib-Khattak/facebook-automation-skills?color=111827&label=release" alt="Latest release">
   <img src="https://img.shields.io/badge/Claude_Code-Compatible-D97757?logo=anthropic&logoColor=white" alt="Claude Code Compatible">
   <img src="https://img.shields.io/badge/Codex-Compatible-111827" alt="Codex Compatible">
   <img src="https://img.shields.io/badge/Claude-Skills-8A63D2" alt="Claude Skills">
   <img src="https://img.shields.io/badge/License-MIT-22C55E.svg" alt="MIT License">
-  <img src="https://img.shields.io/github/stars/Sohaib-Khattak/facebook-skills?style=social" alt="GitHub stars">
+  <img src="https://img.shields.io/github/stars/Sohaib-Khattak/facebook-automation-skills?style=social" alt="GitHub stars">
   <img src="https://img.shields.io/badge/PRs-welcome-F59E0B.svg" alt="PRs Welcome">
 </p>
 
-> **Part of [Sohaib Khattak's](https://github.com/Sohaib-Khattak) social media AI skill repos:** [Facebook](https://github.com/Sohaib-Khattak/facebook-skills) · [Instagram](https://github.com/Sohaib-Khattak/instagram-agent-skill) · [TikTok](https://github.com/Sohaib-Khattak/tiktok-skills) · [YouTube](https://github.com/Sohaib-Khattak/youtube-agent-skill)
+> **Part of [Sohaib Khattak's](https://github.com/Sohaib-Khattak) social media AI skill repos:** [Facebook](https://github.com/Sohaib-Khattak/facebook-automation-skills) · [Instagram](https://github.com/Sohaib-Khattak/instagram-automation-skills) · [TikTok](https://github.com/Sohaib-Khattak/tiktok-automation-skills) · [YouTube](https://github.com/Sohaib-Khattak/youtube-automation-skills)
 
 **8 skills that turn Claude Code and Codex into your Facebook Page content team.** They write and audit Page posts in your voice, lean into the under-80-character engagement sweet spot, read the comments on your posts, and plan a week of content. Every draft gets the AI tells stripped and waits for your approval before anything publishes. No coding required.
 
@@ -34,15 +34,15 @@ Pick whichever way you use Claude Code or Codex:
 ### Codex CLI
 
 ```bash
-codex plugin marketplace add Sohaib-Khattak/facebook-skills
+codex plugin marketplace add Sohaib-Khattak/facebook-automation-skills
 codex plugin add facebook-skills@facebook-skills
 ```
 
 To test a local clone before publishing changes:
 
 ```bash
-git clone https://github.com/Sohaib-Khattak/facebook-skills.git
-cd facebook-skills
+git clone https://github.com/Sohaib-Khattak/facebook-automation-skills.git
+cd facebook-automation-skills
 codex plugin marketplace add .
 codex plugin add facebook-skills@facebook-skills
 ```
@@ -52,7 +52,7 @@ codex plugin add facebook-skills@facebook-skills
 1. Open https://claude.ai/code
 2. Go to **Skills** in the sidebar
 3. Click **Add from GitHub**
-4. Paste: `Sohaib-Khattak/facebook-skills`
+4. Paste: `Sohaib-Khattak/facebook-automation-skills`
 5. Done. The skills activate automatically when you ask about Facebook Pages.
 
 ### Claude Desktop (Mac / Windows)
@@ -61,21 +61,21 @@ codex plugin add facebook-skills@facebook-skills
 2. Open **Settings** (gear icon)
 3. Go to **Skills**
 4. Click **Add from GitHub**
-5. Paste: `Sohaib-Khattak/facebook-skills`
+5. Paste: `Sohaib-Khattak/facebook-automation-skills`
 6. Done. Start a new conversation and ask Claude to write a Page post.
 
 ### Claude Code (CLI / VS Code / JetBrains)
 
 ```
-/plugin marketplace add Sohaib-Khattak/facebook-skills
+/plugin marketplace add Sohaib-Khattak/facebook-automation-skills
 /plugin install facebook-skills@facebook-skills
 ```
 
 Or clone the repo and open it as your working directory:
 
 ```bash
-git clone https://github.com/Sohaib-Khattak/facebook-skills.git
-cd facebook-skills
+git clone https://github.com/Sohaib-Khattak/facebook-automation-skills.git
+cd facebook-automation-skills
 ```
 
 ### OpenClaw
@@ -83,11 +83,11 @@ cd facebook-skills
 1. Open your OpenClaw working directory
 2. Clone the skills into it:
    ```bash
-   git clone https://github.com/Sohaib-Khattak/facebook-skills.git
+   git clone https://github.com/Sohaib-Khattak/facebook-automation-skills.git
    ```
 3. In OpenClaw settings, add this to your system prompt:
    ```
-   You have Facebook marketing skills in ./facebook-skills/.
+   You have Facebook marketing skills in ./facebook-automation-skills/.
    For any Facebook task, read the relevant skills/*/SKILL.md first.
    Use lib/url_parser.py for URL parsing and lib/publora_client.py for publishing.
    ```
@@ -98,7 +98,7 @@ cd facebook-skills
 Hermes Agent (Nous Research) follows the agentskills.io open standard and loads `skills/*/SKILL.md` directly. Clone the bundle into your Hermes skills folder:
 
 ```bash
-git clone https://github.com/Sohaib-Khattak/facebook-skills.git ~/.hermes/skills/facebook-skills
+git clone https://github.com/Sohaib-Khattak/facebook-automation-skills.git ~/.hermes/skills/facebook-skills
 ```
 
 Coming from OpenClaw? `hermes claw migrate` imports these skills automatically. Then call `/<skill-name>` from any of your Hermes chat surfaces.
@@ -108,10 +108,10 @@ Coming from OpenClaw? `hermes claw migrate` imports these skills automatically. 
 One command that works across Claude Code, Codex, Cursor, and any other agent that reads SKILL.md files:
 
 ```bash
-npx skills add Sohaib-Khattak/facebook-skills
+npx skills add Sohaib-Khattak/facebook-automation-skills
 ```
 
-> **Found this useful? [Star the repo](https://github.com/Sohaib-Khattak/facebook-skills).** Curated Claude Code and Codex directories rank and gate by star count, so a star is what makes these skills findable for the next person. It is the only thing we ask. No signup, no email.
+> **Found this useful? [Star the repo](https://github.com/Sohaib-Khattak/facebook-automation-skills).** Curated Claude Code and Codex directories rank and gate by star count, so a star is what makes these skills findable for the next person. It is the only thing we ask. No signup, no email.
 
 ## What you can do
 
@@ -315,7 +315,7 @@ facebook-skills/
 | Runtime | Auto-discovers skills? | Setup |
 |---|---|---|
 | **Claude Code** (CLI, Desktop, Web, IDE) | Yes | Install via plugin or clone. Skills activate on matching prompts. |
-| **Codex CLI** | Yes | `codex plugin marketplace add Sohaib-Khattak/facebook-skills` and `codex plugin add facebook-skills@facebook-skills`. |
+| **Codex CLI** | Yes | `codex plugin marketplace add Sohaib-Khattak/facebook-automation-skills` and `codex plugin add facebook-skills@facebook-skills`. |
 | **Anthropic Managed Agents** (`/v1/agents`) | Yes | Pass skill files in the agent context. |
 | **Cursor / Cline / Aider** | Manual | Read `SKILL.md` files as prompt context; import `lib/` as Python. |
 | **LangChain / AutoGen** | No | Use `lib/` as a package; feed `references/` as prompt context. |
@@ -323,7 +323,7 @@ facebook-skills/
 ## Generic Python agent quickstart
 
 ```python
-import sys; sys.path.insert(0, "path/to/facebook-skills")
+import sys; sys.path.insert(0, "path/to/facebook-automation-skills")
 from lib import parse_facebook_url, PubloraClient, publish
 
 parsed = parse_facebook_url("https://www.facebook.com/Stripe/posts/123456789012345")
@@ -372,7 +372,7 @@ Publora's comment and reaction endpoints are LinkedIn-only, and `create-post` on
 ## Maintainer & Attribution
 
 - **Maintainer:** [Sohaib Khattak](https://github.com/Sohaib-Khattak) (`sohaibktk.9058@gmail.com`)
-- **Repository:** [Sohaib-Khattak/facebook-skills](https://github.com/Sohaib-Khattak/facebook-skills)
+- **Repository:** [Sohaib-Khattak/facebook-automation-skills](https://github.com/Sohaib-Khattak/facebook-automation-skills)
 - **Upstream attribution:** Based on the MIT-licensed [facebook-skills](https://github.com/sergebulaev/facebook-skills) project originally created by Sergey Bulaev ([Creative Content Crafts](https://cccrafts.ai)). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [LICENSE](LICENSE) for full attribution.
 
 ## License
@@ -383,9 +383,9 @@ MIT. Powered by [Publora](https://publora.com/?utm_source=github&utm_medium=read
 
 Other social-media AI skill repos maintained by [Sohaib Khattak](https://github.com/Sohaib-Khattak):
 
-- - **facebook-skills - Facebook Pages (this repo)**
-- [instagram-agent-skill](https://github.com/Sohaib-Khattak/instagram-agent-skill) - Instagram
-- - [tiktok-skills](https://github.com/Sohaib-Khattak/tiktok-skills) - TikTok
-- [youtube-agent-skill](https://github.com/Sohaib-Khattak/youtube-agent-skill) - YouTube
+- - **facebook-automation-skills - Facebook Pages (this repo)**
+- [instagram-automation-skills](https://github.com/Sohaib-Khattak/instagram-automation-skills) - Instagram
+- - [tiktok-automation-skills](https://github.com/Sohaib-Khattak/tiktok-automation-skills) - TikTok
+- [youtube-automation-skills](https://github.com/Sohaib-Khattak/youtube-automation-skills) - YouTube
 
 See also the [Anthropic Skills repo](https://github.com/anthropics/skills).

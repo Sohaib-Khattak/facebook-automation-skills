@@ -8,8 +8,8 @@
     "email": "sohaibktk.9058@gmail.com"
   },
   "license": "MIT",
-  "homepage": "https://github.com/Sohaib-Khattak/facebook-skills",
-  "repository": "https://github.com/Sohaib-Khattak/facebook-skills",
+  "homepage": "https://github.com/Sohaib-Khattak/facebook-automation-skills",
+  "repository": "https://github.com/Sohaib-Khattak/facebook-automation-skills",
   "keywords": [
     "facebook",
     "facebook pages",
@@ -34,7 +34,7 @@
       "Read",
       "Write"
     ],
-    "websiteURL": "https://github.com/Sohaib-Khattak/facebook-skills",
+    "websiteURL": "https://github.com/Sohaib-Khattak/facebook-automation-skills",
     "defaultPrompt": [
       "Write a short punchy Facebook Page post from my notes.",
       "Draft replies to the comments on my latest Page post.",

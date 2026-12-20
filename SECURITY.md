@@ -18,8 +18,8 @@ mishandles credentials, or an unsafe command pattern), please report it
 privately:
 
 - **Preferred:** open a private report via
-  [GitHub Security Advisories](https://github.com/Sohaib-Khattak/facebook-skills/security/advisories/new)
-- **Alternative:** email `sohaibktk.9058@gmail.com` with subject `[SECURITY] facebook-skills`
+  [GitHub Security Advisories](https://github.com/Sohaib-Khattak/facebook-automation-skills/security/advisories/new)
+- **Alternative:** email `sohaibktk.9058@gmail.com` with subject `[SECURITY] facebook-automation-skills`
 
 Please include:
 
